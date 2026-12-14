@@ -1,5 +1,6 @@
 ---
-name: sql-explainer description: > Explains, analyzes, debugs, documents and optimizes SQL queries. Use when users provide SQL code, ask what a query does, need help understanding joins, CTEs, aggregations, window functions, query logic or SQL performance.
+name: sql-explainer
+description: Explains, analyzes, debugs, documents and optimizes SQL queries. Use when users provide SQL code, ask what a query does, need help understanding joins, CTEs, aggregations, window functions, query logic or SQL performance.
 disable-model-invocation: true
 ---
 
