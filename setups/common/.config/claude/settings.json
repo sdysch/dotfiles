@@ -22,7 +22,6 @@
       "Bash(apt *)",
       "Bash(apt-get *)",
       "Bash(pacman *)",
-      "Bash(git push *)",
       "Bash(git reset *)",
       "Bash(git clean *)",
       "Bash(git checkout -- *)",
