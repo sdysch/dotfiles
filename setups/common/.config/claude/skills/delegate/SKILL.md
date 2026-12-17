@@ -40,7 +40,7 @@ Do not assume the new agent can access this conversation.
 For each independent task:
 1. Verify the branch name does not already exist.
 2. Create a dedicated branch and worktree, using the <project_root>/.claude/worktrees/ layout
-3. Create a prompt file outside the repository worktree.
+3. Write the prompt file to `${CLAUDE_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/claude}/delegate/prompts/<project-name>/<task-name>.md`, creating the directory if needed. Never write it inside the repository worktree.
 4. Check the session name is free with `tmux has-session -t <task-name>` (it succeeds if the name is taken; if so, pick a different name). Then create a detached session in the worktree: `tmux new-session -d -s <task-name> -c <worktree>`.
 5. Start Claude Code in that session.
 6. Deliver the prompt to the new Claude session, then confirm it arrived with `tmux capture-pane -p -t <task-name>`.
