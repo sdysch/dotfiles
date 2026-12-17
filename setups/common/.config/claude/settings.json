@@ -83,5 +83,113 @@
     "command": "${CLAUDE_CONFIG_DIR:-$HOME/.config/claude}/scripts/statusline-command.sh"
   },
   "theme": "dark",
-  "editorMode": "vim"
+  "editorMode": "vim",
+  "spinnerVerbs": {
+  	  "mode": "replace",
+  	  "verbs": [
+  	  	  "blink-182-ing",
+  	  	  "all-the-small-processing",
+  	  	  "dammit-int",
+  	  	  "whats-my-age-againing",
+  	  	  "feeling-this-ing",
+  	  	  "first-dating",
+  	  	  "aliens-existing",
+  	  	  "anthem-ing",
+
+  	  	  "entering-shikari",
+  	  	  "sorry-youre-not-a-winnering",
+  	  	  "mothershipping",
+  	  	  "satellites-ing",
+  	  	  "arguing-with-thermodynamics",
+  	  	  "gandhi-mat-ing",
+  	  	  "taking-to-the-skies",
+  	  	  "system-melting",
+  	  	  "living-outside",
+  	  	  "juggernauting",
+
+  	  	  "fat-lipping",
+  	  	  "still-waiting",
+  	  	  "getting-in-too-deep",
+  	  	  "motivationing",
+  	  	  "hell-songing",
+  	  	  "underclass-heroing",
+  	  	  "making-no-difference-to-me",
+  	  	  "pieces-ing",
+  	  	  "screaming-bloody-murder",
+
+  	  	  "crawling",
+  	  	  "numb-ing",
+  	  	  "breaking-the-habit",
+  	  	  "fainting",
+  	  	  "bleeding-it-out",
+  	  	  "waiting-for-the-end",
+  	  	  "papercutting",
+  	  	  "leaving-out-all-the-rest",
+  	  	  "two-facing",
+  	  	  "emptying-the-machine",
+  	  	  "heavy-crowning",
+  	  	  "hybrid-theorising",
+  	  	  "meteora-ising",
+
+  	  	  "scar-tissuing",
+  	  	  "snowing (Hey Oh)",
+  	  	  "cant-stopping",
+  	  	  "dani-california-ing",
+  	  	  "tell-me-babying",
+  	  	  "giving-it-away",
+
+  	  	  "fading-to-black",
+  	  	  "entering-sandman",
+  	  	  "master-of-puppeteering",
+  	  	  "nothing-else-mattering",
+  	  	  "seeking-and-destroying",
+
+  	  	  "møffing",
+
+  	  	  "schlepping",
+  	  	  "kvetching",
+  	  	  "schvitzing",
+  	  	  "adding-chutzpah",
+  	  	  "mensch-ing",
+  	  	  "baking-schnitzel",
+
+  	  	  "llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch-ing",
+  	  	  "llanfair-pg-ing",
+  	  	  "cwtch-ing",
+
+  	  	  "photosynthesising",
+  	  	  "propagating",
+  	  	  "composting",
+
+  	  	  "viming",
+  	  	  "neoviming",
+  	  	  "segfaulting",
+  	  	  "escaping-insert-mode-ing",
+
+  	  	  "proofing",
+  	  	  "caramelising",
+
+  	  	  "breakdowning",
+  	  	  "moshing",
+  	  	  "headbanging",
+  	  	  "crowd-surfing",
+
+  	  	  "respawning",
+  	  	  "min-maxing",
+  	  	  "farming XP",
+
+  	  	  "faffing",
+  	  	  "pottering",
+  	  	  "brewing-tea",
+  	  	  "keeping-calm-and-carrying-on",
+  	  	  "live-laugh-loving",
+
+  	  	  "paprika-ing",
+  	  	  "goulashing",
+  	  	  
+  	  	  "zooming",
+  	  	  
+  	  	  "bolusing"
+	  ]
+  }
 }
