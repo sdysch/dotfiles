@@ -41,9 +41,9 @@ For each independent task:
 1. Verify the branch name does not already exist.
 2. Create a dedicated branch and worktree, using the <project_root>/.claude/worktrees/ layout
 3. Create a prompt file outside the repository worktree.
-4. Launch a new tmux window in the worktree directory.
-5. Start Claude Code in that window.
-6. Deliver the prompt to the new Claude session.
+4. Check the session name is free with `tmux has-session -t <task-name>` (it succeeds if the name is taken; if so, pick a different name). Then create a detached session in the worktree: `tmux new-session -d -s <task-name> -c <worktree>`.
+5. Start Claude Code in that session.
+6. Deliver the prompt to the new Claude session, then confirm it arrived with `tmux capture-pane -p -t <task-name>`.
 
 ## Agent instructions
 Every delegated agent must:
@@ -61,7 +61,7 @@ After launching agents, report:
 - Task name
 - Branch name
 - Worktree path
-- tmux window
+- tmux session, and how to attach to it (`tmux attach -t <task-name>`)
 - Task description
 
 Return control to the user.
