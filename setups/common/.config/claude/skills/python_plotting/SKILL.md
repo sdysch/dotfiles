@@ -1,4 +1,4 @@
-u---
+---
 name: python-plotting
 description: Best practices for Matplotlib data visualization, plotting, and creating publication-quality figures in Python
 ---

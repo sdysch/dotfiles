@@ -1,4 +1,3 @@
-
 ---
 name: python
 description: Python coding, review, debugging, and refactoring guidelines. Use for general Python implementation/style/testing; not for pandas-specific data manipulation or plotting.

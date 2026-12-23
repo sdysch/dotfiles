@@ -41,7 +41,8 @@
       "Bash(reboot)",
       "Bash(*prune*)"
     ],
-    "blockReadsOutsideWorkingDirectories": true
+    "blockReadsOutsideWorkingDirectories": true,
+    "defaultMode": "auto"
   },
   "sandbox": {
     "enabled": true,
@@ -49,6 +50,7 @@
       "preset": "standard"
     }
   },
+  "attribution": false,
   "hooks": {
     "UserPromptSubmit": [
       {
@@ -155,6 +157,7 @@
   	  	  "shouting-into-the-great-unknown",
   	  	  "getting-no-sleep-tonight",
   	  	  "descending-in-a-light-beam",
+  	  	  "writing-code-for-future-historians",
 
 
   	  	  "fat-lipping",
@@ -249,5 +252,8 @@
   	  	  
   	  	  "bolusing"
 	  ]
+  },
+  "skillOverrides": {
+    "code_pair_programmer": "off"
   }
 }
